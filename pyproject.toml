@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lightningchart-mcp-server"
+version = "1.0.0"
+description = "MCP server that gives AI agents LightningChart Python source-of-truth guidance."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "LightningChart Ltd." }]
+requires-python = ">=3.10"
+dependencies = ["mcp>=2,<3"]
+keywords = ["lightningchart", "lcpy", "mcp", "model-context-protocol", "charts", "data-visualization", "ai-agent"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://lightningchart.com/python-charts/"
+Documentation = "https://lightningchart.com/python-charts/docs/"
+
+[project.scripts]
+lightningchart-mcp-server = "lightningchart_mcp_server.server:main"
+
+[tool.setuptools.package-data]
+lightningchart_mcp_server = ["context.md"]
